@@ -121,6 +121,8 @@ weather-receipts print --days 7
 weather-receipts print --location "Tokyo, JP" --units imperial
 ```
 
+![Weather forecast types](./assets/weather-receipts-types.png "Weather forecast types")
+
 ## Usage
 
 ```
