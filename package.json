@@ -1,0 +1,67 @@
+{
+  "name": "weather-receipts",
+  "version": "0.1.0",
+  "description": "Print weather forecasts to an Epson TM-T88V/TM-T88VII thermal receipt printer (or any ESC/POS-compatible printer over USB, TCP, or CUPS).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "weather-receipts": "bin/weather-receipts.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node bin/weather-receipts.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write \"src/**/*.ts\" \"*.{json,md}\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"*.{json,md}\"",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "thermal-printer",
+    "escpos",
+    "epson",
+    "tm-t88v",
+    "tm-t88vii",
+    "weather",
+    "forecast",
+    "open-meteo",
+    "cli",
+    "receipt"
+  ],
+  "author": "Sascha Corti",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TechPreacher/weather-receipts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TechPreacher/weather-receipts/issues"
+  },
+  "homepage": "https://github.com/TechPreacher/weather-receipts#readme",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "usb": "^2.17.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.1.0",
+    "eslint": "^10.4.1",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.4.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.60.0",
+    "vitest": "^4.1.6"
+  }
+}
