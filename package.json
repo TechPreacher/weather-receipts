@@ -51,7 +51,7 @@
   },
   "homepage": "https://github.com/TechPreacher/weather-receipts#readme",
   "dependencies": {
-    "commander": "^14.0.2",
+    "commander": "^15.0.0",
     "usb": "^2.17.0"
   },
   "devDependencies": {
